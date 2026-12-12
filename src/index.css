@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-wood-900: #23170F;
+  --color-wood-800: #4A3222;
+  --color-wood-700: #6F4E37;
+  --color-wood-500: #9A6E4E;
+  --color-wood-300: #C8A98E;
+  --color-wood-200: #E6DACD;
+  --color-wood-100: #F6EFE8;
+  --color-wood-50: #FCF9F5;
+}
+
+:root {
+  --har-bg: #FFFFFF;
+  --har-surface: #FCF9F5;
+  --har-soft: #F6EFE8;
+  --har-card: #FFFFFF;
+  --har-accent: #6F4E37;
+  --har-accent-dark: #4A3222;
+  --har-ink: #23170F;
+  --har-muted: #6B4F3B;
+  --har-border: #E6DACD;
+  --har-logo-accent: #C69262;
+  --har-footer-bg: #4A3222;
+  --har-button-text: #FFFFFF;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--har-bg);
+    color: var(--har-ink);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
